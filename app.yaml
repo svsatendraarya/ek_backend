@@ -1,0 +1,8 @@
+runtime: nodejs20
+instance_class: F2
+network:
+  session_affinity: true # Required for WebSocket connections
+handlers:
+- url: /.*
+  secure: always
+  script: auto
